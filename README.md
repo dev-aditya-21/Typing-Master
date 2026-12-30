@@ -2,7 +2,7 @@
 
 A simple typing speed test made with pure HTML, CSS, and JavaScript. No frameworks or external libraries — just open and start typing.
 
-**Live demo:** https://dev-aditya-21.github.io/Typing-Master/
+**Live demo:** https://dev-aditya-code.github.io/Typing-Master/
 
 ## Features
 - 60-second timer that starts on your first key press
